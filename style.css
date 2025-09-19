@@ -1,0 +1,124 @@
+* { margin: 0; padding: 0; box-sizing: border-box; } body{ background-color: black; } .contener { width: 100%; /* ياخد طول الشاشة كامل */ display: grid; grid-template-columns: 240px 2fr 1fr; /* الهيدر ثابت، الوسط أكبر، اليمين أصغر */ grid-template-rows: 1fr; /* طول كامل */ gap: 20px; } header { grid-column: 1/2; height: 100%; background: #111; display: flex; flex-direction: column; justify-content: space-around; } header .loogo { width: 30%; height: 14%; } header .loogo img { width: 100%; height: 100%; border-radius: 50%; } header .icons { display: flex; flex-direction: column; justify-content: space-evenly; } header .icons a { padding: 6px 10px; display: inline-block; transition: 0.6s; width: 80%; border-radius: 10px; color: aliceblue; text-decoration: none; font-weight: bold; } header .icons a:hover { background-color: rgb(56, 55, 55); } header .icons a i { color: aliceblue; margin-right: 10px; } header .icons button { display: inline-block; background-color: rgb(88, 145, 244); color: white; font-weight: bold; padding: 5px 12px; border: none; align-self: flex-end; border-radius: 30px; transition: 0.5s; } header .icons button:hover { background-color: rgb(0, 82, 223); } /* Feed */ .feed { grid-column: 2/3; background: #111; padding: 15px; height: 100%; overflow-y: auto;height: 100vh; } .composer { display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid #333; padding-bottom: 15px; margin-bottom: 15px; } .composer .avatar { width: 40px; height: 40px; border-radius: 50%; } .composer textarea { width: 100%; background: transparent; border: none; color: white; resize: none; font-size: 15px; outline: none; } .composer .post-btn { align-self: flex-end; background: #1da1f2; color: white; border: none; padding: 6px 14px; border-radius: 20px; cursor: pointer; } .post { display: flex; gap: 10px; padding: 15px 0; border-bottom: 1px solid #333; } .post .avatar { width: 45px; height: 45px; border-radius: 50%; } .post .content { flex: 1; } .post .meta { color: #aaa; font-size: 13px; margin-bottom: 5px; } .post p { margin: 0; font-size: 15px; line-height: 1.4; } .post .actions { display: flex; gap: 25px; margin-top: 8px; color: #aaa; font-size: 16px; } .post .actions i:hover { color: #1da1f2; cursor: pointer; } /* Left Sidebar */ .left-sidebar { grid-column: 3/4; background: #111; padding: 15px; height: 100vh; overflow-y: auto; } .left-sidebar input { border: 2px solid blue; border-radius: 20px; background-color: inherit; color: whitesmoke; font-weight: bold; padding: 4px 9px; } .left-sidebar .upotSecrch { background-color: #333; border-radius: 10px; margin: 10px; width: 100%; } .upotSecrch .upotSecrch_up { padding: 10px; display: flex; justify-content: space-between; align-items: center; color: aliceblue; } .upotSecrch h5 { color: whitesmoke; font-weight: bolder; margin-left: 10px; margin-top: 10px; } .upotSecrch .upotSecrch_up .upotSecrch_up_div1 p, .upotSecrch .upotSecrch_up .upotSecrch_up_div1 h6 { padding: 0; margin: 0; color: rgb(146, 147, 148); } .upotSecrch .upotSecrch_up .upotSecrch_up_div1 h5 { font-size: 15px; font-weight: bolder; } .upotSecrch_up i { cursor: pointer; } .upotSecrch hr { height: 3px; width: 80%; margin: auto; background-color: aliceblue; margin-bottom: 5px; } .xxx { display: none; } /* Media Queries */ @media (max-width: 732px) { header { width: auto; max-width: 300px; min-width: 200px; grid-column: 1/6; grid-row: 1/2; background: #111; display: none; flex-direction: row; justify-content: space-around; } .xxx .icons a { display: block; padding: 10px; margin: 5px 0; border-radius: 10px; color: aliceblue; text-decoration: none; font-weight: bold; transition: 0.6s; } .xxx .icons a:hover { background-color: rgb(56, 55, 55); } .xxx .icons a i { color: aliceblue; margin-right: 10px; } .xxx .icons button { display: block; margin: 10px auto; background-color: rgb(88, 145, 244); color: white; font-weight: bold; padding: 5px 12px; border: none; border-radius: 30px; transition: 0.5s; } .xxx .icons button:hover { background-color: rgb(0, 82, 223); } .offcanvas { background-color: #111 !important; color: aliceblue; } .offcanvas .btn-close { filter: invert(1); } .feed { margin-top: 100px; grid-column: 2/4; flex: 1; background: #111; border-left: 1px solid #333; border-right: 1px solid #333; padding: 15px; } .left-sidebar { margin-top: 100px; grid-column: 4/6; padding-top: 10px; display: flex; align-items: center; flex-direction: column; } } /* Media Query لتصغير الشاشات */ @media (max-width: 900px) { .contener { grid-template-columns: 1fr 1fr; /* الهيدر يختفي، الوسط أكبر */ } header { display: none; } .xxx { display: block; } .feed { margin-top: 100px; grid-column: 1/2; } .left-sidebar { margin-top: 120px; grid-column: 2/3; } } /* Media Query للشاشات الصغيرة جداً */
+ @media (max-width: 600px) { .contener { grid-template-columns: 1fr; /* العنصر الأوسط فقط يظهر */ } .left-sidebar { display: none; } .feed { grid-column: 1/2; } }
+
+
+.blac{
+    color: black;
+    
+}
+
+.loves{
+    color: red;
+}
+
+.text{
+    color: rgb(255, 255, 255);
+}
+.nav {
+    background-color: rgb(57, 6, 31);
+    height: 70px;
+    padding: 0;
+   
+}
+
+.logl {
+    display: flex;
+    color: aliceblue;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.logl img {
+    width: 30px;
+    height: 30px;
+}
+
+.logl h3 a {
+    color: aliceblue;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.logl h3 a:hover {
+    color: rgb(255, 239, 120);
+}
+
+
+.nav1 {
+    display: flex;
+    justify-content: space-between;
+    gap: 17px;
+    list-style: none;
+    transition: 0.6s;
+}
+
+
+.nav1 li a {
+    color: aliceblue;
+    font-weight: bold;
+}
+
+.nav1 li a:hover {
+    color: greenyellow;
+}
+
+.clickNav {
+    display: none;
+  background-color: #123; 
+
+}
+
+
+.nav {
+  display: none;
+   
+}
+
+
+
+@media (max-width: 900px) {
+      .nav {
+        display: block;
+    }
+    .clickNav {
+        display: block;
+    }
+    header {
+        display: none;
+    }
+}
+
+
+
+.love {
+  position: relative;
+  display: inline-block;
+}
+
+.love .like-count {
+  position: absolute;
+  top: 100%;     /* تحت القلب مباشرة */
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;   /* أصغر من القلب */
+  color: #d41010;       /* لون مناسب */
+  margin-top: 4px;   /* مسافة بسيطة */
+}
+
+
+.nav-item a{
+    color: antiquewhite; text-decoration: none; display:flex;gap: 10px; align-items: center;
+}
+
+.del{
+    color: white;
+}
+.nav-item button{
+    padding: 5px 10px ;
+    background-color: #1da1f2;
+    border-radius: 20px;
+    border: none;
+    color: whitesmoke;
+    font-weight: bold;
+}
